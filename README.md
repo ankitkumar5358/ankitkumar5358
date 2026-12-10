@@ -36,7 +36,7 @@ I'm a developer based in Jaipur, India, with two years in React frontend develop
 
 <h3 align="left">Connect with me</h3>
 
-[LinkedIn](https://www.linkedin.com/in/ankit-kumar-1401/) · [X / Twitter](https://twitter.com/createrankit) · [HackerRank](https://www.hackerrank.com/createrankit) · [devRant](https://devrant.com/users/ankit5358) · [Instagram](https://www.instagram.com/ankitkumar5358/) · [Facebook](https://www.facebook.com/createrankit/)
+[LinkedIn](https://www.linkedin.com/in/ankit-kumar-1401/)  · [HackerRank](https://www.hackerrank.com/createrankit) · [devRant](https://devrant.com/users/ankit5358)
 
 <h3 align="left">GitHub activity</h3>
 
